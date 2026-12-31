@@ -1,0 +1,45 @@
+Result Size: 559 x 586
+
+
+      and to a future we can keep building together.
+    </p>
+​
+    <h2 style="text-align:center">Yours, in every universe. ♾️❤️</h2>
+    <p style="text-align:center">— Saksham 💌</p>
+  </div>
+</section>
+​
+<footer>
+  Made with so much love, just for you, Devanshi. 💗<br>
+  <p>One universe, one very special girl, and a whole new year. ✨</p>
+</footer>
+​
+</main>
+​
+<script>
+function reveal(id) {
+  const item = document.getElementById(id);
+  item.classList.toggle('hidden');
+}
+​
+const emojis = ['💗','💕','❤️','🎀','✨','💖'];
+​
+function createHeart() {
+  const heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.textContent = emojis[Math.floor(Math.random()*emojis.length)];
+  heart.style.left = Math.random()*100 + 'vw';
+  heart.style.fontSize = (14 + Math.random()*20) + 'px';
+  heart.style.animationDuration = (5 + Math.random()*5) + 's';
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 10000);
+}
+​
+setInterval(createHeart, 650);
+</script>
+​
+</body>
+</html>
+​
+
+
